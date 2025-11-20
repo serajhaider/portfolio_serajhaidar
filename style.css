@@ -1,0 +1,29 @@
+h1{
+    color: Black;
+    background: ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+nav ul {
+    text-align: center;
+    padding: 0;
+    margin: 0;
+    
+}
+nav ul {
+    text-align: center;
+    padding: 0;
+    margin: 0;
+}
+
+nav ul li {
+    list-style: none;
+    display: inline;
+    padding: 20px;
+    margin-right: 20px;
+
+}
+
