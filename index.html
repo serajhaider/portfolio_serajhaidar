@@ -1,55 +1,67 @@
-<!Doctype html>
-<html>
+<!DOCTYPE html>
+<html lang="en">
 <head>
-<title>Portfolio-Seraj Haidar Rain</title>
-
-
-<link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="images/favicon.ico">
 </head>
-
 <body>
-<header>
-	
-	<h1>Seraj Haidar Rain</h1>
-    <nav>
-        <ul>
-            <li><a href="#">Home</a></li>
-            <li><a href="#">About</a></li>
-            <li><a href="#">Services</a></li>
-            <li><a href="#">Projects</a></li>
-            <li><a href="#">Contact</a></li>
-        </ul>
-    </nav>
-</header>
-		
-		<section class="details">
 
-		<p>Hello my name is Seraj Haidar Rain from janakpur. I am studing bachelor at herlad colllege, near naxal. I have choose the faculty of Bsc(hons) computer Science.</p>
+    <header>
+        <h1>Seraj Haidar Rain</h1>
+        <nav>
+            <ul>
+                <li><a href="#about">About</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-		</section>
+    <section id="about" class="section">
+        <h2>About Me</h2>
 
+        <img src="Seraj.png" alt="Profile Photo" class="profile-photo">
 
-		<img src="https://tse3.mm.bing.net/th/id/OIP.4hp5Oqm3La_tpg4b_MigtwHaEK?rs=1&pid=ImgDetMain&o=7&rm=3">
+        <p>
+            My name is Seraj Haidar Rain, and I am a student developing my learning in programming and web development. I have done some projects, such as a Caesar Cipher program, a Tic-Tac-Toe game in Python, and a weather app using PHP/MySQL with the OpenWeather API. I enjoy trying to create little projects to develop my skills, and I will develop skills step by step.
+        </p>
+    </section>
 
-		<section>
-			<div class="skills">
+    <section id="projects" class="section">
+        <h2>My Projects</h2>
 
-				<div class="skills-list">
-					<h2>Python</h2>
-					<p>I have done to many project on python</p>
-					<li>Ceasor Cipher</li>
-					<li>tic-tac toe</li>
-				</div>	
-			</div>
-		</section>
+        <div class="project-card">
+            <!-- Screenshot Placeholder -->
+            <img src="project.png" alt="Project Screenshot">
 
-		<section>
-			
-		</section>
+            <h3>My First Project</h3>
+            <p>This is a simple HTML and CSS page that I created as part of my portfolio. In this project you can see that all the apart of website is fully 3D Design.</p>
+        </div>
+    </section>
 
-		
+    <section id="contact" class="section">
+        <h2>Contact Me</h2>
 
+        <form>
+            <label>Name:</label>
+            <input type="text" placeholder="Enter your name" required>
 
+            <label>Email:</label>
+            <input type="email" placeholder="Enter your email" required>
 
-	</body>
-	</html>
+            <label>Message:</label>
+            <textarea placeholder="Write your message here"></textarea>
+
+            <button type="submit">Send</button>
+        </form>
+    </section>
+
+    <footer>
+        <p>© 2025 Seraj Haidar Rain. All Rights Reserved.</p>
+    </footer>
+
+</body>
+</html>

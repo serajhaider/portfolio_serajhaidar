@@ -1,29 +1,100 @@
-h1{
-    color: Black;
-    background: ;
-    display: flex;
-    justify-content: center;
-    align-items: center;
-    text-align: center;
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
 }
 
-nav ul {
-    text-align: center;
-    padding: 0;
-    margin: 0;
-    
-}
-nav ul {
-    text-align: center;
-    padding: 0;
-    margin: 0;
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f8f8;
+    color: #333;
+    line-height: 1.5;
 }
 
-nav ul li {
-    list-style: none;
-    display: inline;
+
+header {
+    background: #333;
+    color: white;
     padding: 20px;
-    margin-right: 20px;
-
+    text-align: center;
 }
 
+header nav ul {
+    list-style: none;
+    margin-top: 10px;
+}
+
+header nav ul li {
+    display: inline-block;
+    margin: 0 15px;
+}
+
+header nav ul li a {
+    color: white;
+    text-decoration: none;
+}
+
+header nav ul li a:hover {
+    text-decoration: underline;
+}
+
+.section {
+    padding: 40px;
+    max-width: 800px;
+    margin: auto;
+}
+
+.profile-photo {
+    width: 300px;
+    height: 300px;
+    border-radius: 100px;
+    display: block;
+    margin: 20px auto;
+}
+
+.project-card {
+    background: white;
+    padding: 20px;
+    border-radius: 8px;
+    box-shadow: 0 0 10px rgba(0,0,0,0.1);
+    margin-top: 20px;
+}
+
+.project-card img {
+    width: 100%;
+    border-radius: 5px;
+    margin-bottom: 15px;
+}
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+input, textarea {
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+}
+
+button {
+    padding: 12px;
+    border: none;
+    background: #333;
+    color: white;
+    border-radius: 5px;
+    cursor: pointer;
+}
+
+button:hover {
+    background: black;
+}
+
+footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    background: #333;
+    color: white;
+}
